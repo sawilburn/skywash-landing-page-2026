@@ -5,7 +5,7 @@ import { SupabaseImage } from '../components/SupabaseImage';
 import { PartnersAndMemberships } from '../components/PartnersAndMemberships';
 import { getSiteImage, SiteImage } from '../lib/siteImages';
 
-const OFFER_DEADLINE = new Date('2026-11-26T23:59:59').getTime();
+const OFFER_DEADLINE = new Date('2026-12-31T23:59:59').getTime();
 
 function useCountdown(target: number) {
   const [now, setNow] = useState(() => Date.now());
@@ -67,18 +67,18 @@ export function HomePage() {
               <div className="relative z-10">
                 <div className="flex items-center justify-center gap-3 mb-3">
                   <Timer size={26} className="text-yellow-300 animate-pulse" />
-                  <span className="text-sm font-bold uppercase tracking-widest text-yellow-200">Before the Snow — Time Is Running Out</span>
+                  <span className="text-sm font-bold uppercase tracking-widest text-yellow-200">December Special — Time Is Running Out</span>
                   <Timer size={26} className="text-yellow-300 animate-pulse" />
                 </div>
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2 leading-tight">
-                  Book Window Cleaning Now &amp; Get Free Sill Cleaning
+                  Book Interior &amp; Exterior Window Cleaning, Get 50% Off Your 2nd Cleaning
                 </h2>
                 <p className="text-lg sm:text-xl font-semibold text-red-50 mb-5">
-                  Book before Thanksgiving and we will clean your window sills for free. Get your windows sparkling before the snow arrives.
+                  Book interior and exterior window cleaning this December and get 50% off your second cleaning. Your second visit must be used within 6 months.
                 </p>
 
                 {countdown.expired ? (
-                  <p className="text-2xl font-extrabold text-yellow-300">This offer has ended — thank you for a great season!</p>
+                  <p className="text-2xl font-extrabold text-yellow-300">This offer has ended — check back soon for our next special!</p>
                 ) : (
                   <div className="flex items-center justify-center gap-3 sm:gap-4 mb-5">
                     <CountdownUnit value={countdown.days} label="Days" />
@@ -92,14 +92,14 @@ export function HomePage() {
                 )}
 
                 <p className="text-sm sm:text-base font-medium text-red-50 mb-3">
-                  Book before Thanksgiving to receive free sill cleaning with your window cleaning
+                  Book in December to receive 50% off your second cleaning — must be used within 6 months
                 </p>
                 <Link
                   to="/residential"
                   state={{ scrollTo: 'residential-form' }}
                   className="inline-flex items-center gap-2 bg-white text-red-700 px-6 py-2.5 rounded-full text-base font-bold shadow-lg hover:bg-yellow-50 hover:text-red-800 transition-colors"
                 >
-                  Book Window Cleaning
+                  Book Window Cleaning &amp; Save 50%
                   <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
