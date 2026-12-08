@@ -71,10 +71,10 @@ export function HomePage() {
                   <Timer size={26} className="text-yellow-300 animate-pulse" />
                 </div>
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2 leading-tight">
-                  Book Interior &amp; Exterior Window Cleaning, Get 50% Off Your 2nd Cleaning
+                  Book Window Cleaning Now &amp; Get 50% Off Sill Cleaning
                 </h2>
                 <p className="text-lg sm:text-xl font-semibold text-red-50 mb-5">
-                  Book interior and exterior window cleaning this December and get 50% off your second cleaning. Your second visit must be used within 6 months.
+                  Book window cleaning this December and get 50% off sill cleaning. Get your windows sparkling this holiday season.
                 </p>
 
                 {countdown.expired ? (
@@ -92,14 +92,14 @@ export function HomePage() {
                 )}
 
                 <p className="text-sm sm:text-base font-medium text-red-50 mb-3">
-                  Book in December to receive 50% off your second cleaning — must be used within 6 months
+                  Book in December to receive 50% off sill cleaning with your window cleaning
                 </p>
                 <Link
                   to="/residential"
                   state={{ scrollTo: 'residential-form' }}
                   className="inline-flex items-center gap-2 bg-white text-red-700 px-6 py-2.5 rounded-full text-base font-bold shadow-lg hover:bg-yellow-50 hover:text-red-800 transition-colors"
                 >
-                  Book Window Cleaning &amp; Save 50%
+                  Book Window Cleaning &amp; Save on Sill Cleaning
                   <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
