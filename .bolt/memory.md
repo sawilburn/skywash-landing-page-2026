@@ -9,30 +9,32 @@
 ## Brand personality & voice
 
 - Trustworthy, professional service brand.
-- Page copy uses direct, benefit-oriented headings (e.g., "Why Homeowners Trust Our Team").
-- Seasonal promotions (e.g., back-to-school special) were used but can be removed on request.
+- Copy uses direct, benefit-oriented headings (e.g., "Why Homeowners Trust Our Team").
+- Seasonal promotions with countdown timers are an established pattern (now a December special on the main page).
 
 ## Visual design & UX direction
 
 - Vite + React with JSX, Tailwind CSS, and Lucide React icons.
-- Page structure: hero section followed by trust/value proposition sections.
+- Page structure: top promo banner → hero → trust/value proposition sections.
 - Campaign pages mirror existing service pages in look, layout, and form placement.
-- Lead form fields: First Name, Email, Property Address, Service Required dropdown.
-- Service dropdown is scoped per page (e.g., solar campaign page lists only Solar Panel Cleaning).
+- Lead form fields: First Name, Email, Property Address, Service Required dropdown (scoped per page, e.g., solar campaign lists only Solar Panel Cleaning).
+- Top banner includes a countdown timer with a graceful "offer ended" message after expiry.
 - Production-quality, distinctive designs expected; avoid generic templates.
 - No additional UI/theme packages unless explicitly requested.
 
 ## Decisions, constraints & rationale
 
-- Created solar campaign page at `/campaigns/holiday-solar-cleaning` as its own file, modeled on the window cleaning page with solar-focused benefits.
+- Main page banner now promotes the December special: book interior + exterior window cleaning in December → 50% off a 2nd cleaning (must be used within 6 months); countdown targets end of December 31, then shows "offer has ended".
+- Solar campaign page at `/campaigns/holiday-solar-cleaning` modeled on the window cleaning page with solar-focused benefits.
 - Form submissions route to the same lead system and emails as other forms.
-- Removed back-to-school special banner from `/residential/professional-window-cleaning`; page now flows hero → "Why Homeowners Trust Our Team".
-- Prefer editing existing components over creating new files for content removals; create new files for new campaign/service pages.
+- Previously removed back-to-school banner from `/residential/professional-window-cleaning`.
+- Prefer editing existing components for content changes; create new files for new campaign/service pages.
 - Build passes after changes.
 
 ## Open questions & assumptions
 
 - Leads table must be recreated in the live database for form submissions to succeed; awaiting user go-ahead.
-- Other seasonal promotions may exist on other pages — scope of cleanup unknown.
-- Full routing structure and complete list of service/campaign pages not yet mapped.
+- Browser error observed re: image failing to load from photo storage — possibly a connection issue with the image library; user hasn't confirmed if images are broken.
+- Other seasonal promotions may exist on other pages — cleanup scope unknown.
 - Whether a shared promotional banner component exists across multiple pages is unconfirmed.
+- Full routing structure and complete list of service/campaign pages not yet mapped.
