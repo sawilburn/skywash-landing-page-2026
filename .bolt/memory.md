@@ -10,7 +10,7 @@
 
 - Trustworthy, professional service brand.
 - Copy uses direct, benefit-oriented headings (e.g., "Why Homeowners Trust Our Team").
-- Seasonal promotions with countdown timers are an established pattern (now a December special on the main page).
+- Seasonal promotions with countdown timers are an established pattern (current: December special on the main page).
 
 ## Visual design & UX direction
 
@@ -24,7 +24,7 @@
 
 ## Decisions, constraints & rationale
 
-- Main page banner now promotes the December special: book interior + exterior window cleaning in December → 50% off a 2nd cleaning (must be used within 6 months); countdown targets end of December 31, then shows "offer has ended".
+- Main page banner promotes the December special: 50% off sill cleaning with a window cleaning booking (user reverted from an earlier "50% off 2nd cleaning" version, which included a use-within-6-months condition — that condition is no longer part of the offer). Countdown still targets end of December 31, then shows "offer has ended".
 - Solar campaign page at `/campaigns/holiday-solar-cleaning` modeled on the window cleaning page with solar-focused benefits.
 - Form submissions route to the same lead system and emails as other forms.
 - Previously removed back-to-school banner from `/residential/professional-window-cleaning`.
