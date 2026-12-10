@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { useLocation } from 'react-router-dom';
 import { StructuredData } from './components/StructuredData';
 import { HomePage } from './pages/HomePage';
 import { CommercialPage } from './pages/CommercialPage';
@@ -57,13 +58,17 @@ import { HolidayWindowCleaningCampaignPage } from './pages/HolidayWindowCleaning
 import { HolidaySolarCleaningCampaignPage } from './pages/HolidaySolarCleaningCampaignPage';
 import { useSEO } from './hooks/useSEO';
 
+const BARE_LAYOUT_ROUTES = ['/campaigns/holiday-window-cleaning'];
+
 function AppContent() {
   useSEO();
+  const location = useLocation();
+  const isBareLayout = BARE_LAYOUT_ROUTES.includes(location.pathname);
 
   return (
     <>
       <StructuredData />
-      <Header />
+      {!isBareLayout && <Header />}
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/commercial" element={<CommercialPage />} />
@@ -120,7 +125,7 @@ function AppContent() {
           <Route path="/admin/upload-image" element={<ImageUploadPage />} />
           <Route path="/validate" element={<ValidationPage />} />
         </Routes>
-      <Footer />
+      {!isBareLayout && <Footer />}
     </>
   );
 }

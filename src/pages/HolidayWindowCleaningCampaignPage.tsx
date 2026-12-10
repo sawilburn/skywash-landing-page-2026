@@ -99,7 +99,7 @@ export function HolidayWindowCleaningCampaignPage() {
   };
 
   return (
-    <div className="min-h-screen pt-20 bg-[#fbf8f2] text-slate-900">
+    <div className="min-h-screen bg-[#fbf8f2] text-slate-900">
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-green-950 via-green-900 to-green-800 text-white">
         <div className="absolute inset-0 pointer-events-none">
