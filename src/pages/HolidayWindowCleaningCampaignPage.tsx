@@ -127,19 +127,16 @@ export function HolidayWindowCleaningCampaignPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
-              Get a Clearer View This Winter —
-              <span className="text-yellow-200"> 3 Windows Cleaned FREE</span>
+              Free Windows Cleaned — <span className="text-yellow-200">This Winter Only</span>
             </h1>
 
             <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-4 max-w-2xl">
-              Winter is here, and your windows deserve some attention. Book your professional
-              window cleaning and get 3 windows cleaned for free. Crystal-clear views,
-              zero extra cost.
+              Book your professional window cleaning and get 3 windows cleaned for free.
+              Zero extra cost, crystal-clear views.
             </p>
 
             <p className="text-base sm:text-lg text-yellow-200 font-semibold leading-relaxed mb-8 max-w-2xl">
-              Don't wait any longer to clean the windows and remove the dirt and grime from the
-              sills. It's been sitting low on the honey-doo list for months — let us do it!
+              It's low on the honey-do list — we'll tackle it NOW!
             </p>
 
             <button
