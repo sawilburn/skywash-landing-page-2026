@@ -120,7 +120,7 @@ export function HolidayWindowCleaningCampaignPage() {
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-28">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-yellow-300 text-green-950 rounded-full text-xs sm:text-sm font-extrabold uppercase tracking-wide mb-6">
               <Sparkles size={16} className="hidden sm:block" />
               Zero Extra Cost for 3 Windows
@@ -130,7 +130,7 @@ export function HolidayWindowCleaningCampaignPage() {
               Windows Cleaned Free!
             </h1>
 
-            <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-4 max-w-2xl">
+            <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-8 max-w-2xl">
               It's low on the honey-do list — we'll tackle it NOW!
             </p>
 
