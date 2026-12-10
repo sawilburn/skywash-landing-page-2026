@@ -276,6 +276,25 @@ export function HolidayWindowCleaningCampaignPage() {
                 />
               </div>
 
+              <div className="mb-8">
+                <label htmlFor="holiday-package" className="block text-sm font-semibold text-slate-700 mb-2">
+                  Service Level
+                </label>
+                <select
+                  id="holiday-package"
+                  value={formData.packageName}
+                  onChange={(e) => updateField('packageName')(e.target.value)}
+                  className="w-full px-4 py-3 rounded-lg border border-stone-300 bg-white focus:border-green-700 focus:ring-2 focus:ring-green-200 outline-none transition"
+                >
+                  <option value="">Not sure yet (we will recommend one)</option>
+                  {PACKAGES.map((pkg) => (
+                    <option key={pkg.name} value={pkg.name}>
+                      {pkg.name} — {pkg.description}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
               {error && (
                 <p role="alert" className="mb-5 text-sm font-semibold text-red-700 bg-red-50 border border-red-200 rounded-lg px-4 py-3">
                   {error}
@@ -290,9 +309,6 @@ export function HolidayWindowCleaningCampaignPage() {
                 {isSubmitting ? 'Sending...' : 'Request My Holiday Quote'}
                 {!isSubmitting && <ArrowRight size={20} />}
               </button>
-              <p className="text-xs text-slate-500 text-center mt-4">
-                Selected service: <span className="font-semibold text-slate-700">{formData.packageName || 'None (we will recommend one)'}</span>
-              </p>
             </form>
           </div>
         </div>
