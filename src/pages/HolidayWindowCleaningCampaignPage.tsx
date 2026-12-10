@@ -127,15 +127,10 @@ export function HolidayWindowCleaningCampaignPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
-              Free Windows Cleaned — <span className="text-yellow-200">This Winter Only</span>
+              Windows Cleaned Free!
             </h1>
 
             <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-4 max-w-2xl">
-              Book your professional window cleaning and get 3 windows cleaned for free.
-              Zero extra cost, crystal-clear views.
-            </p>
-
-            <p className="text-base sm:text-lg text-yellow-200 font-semibold leading-relaxed mb-8 max-w-2xl">
               It's low on the honey-do list — we'll tackle it NOW!
             </p>
 
