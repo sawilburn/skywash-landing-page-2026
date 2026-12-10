@@ -119,27 +119,29 @@ export function HolidayWindowCleaningCampaignPage() {
           ))}
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-28">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 border border-white/20 rounded-full text-sm font-semibold text-red-100 mb-6">
-              <Sparkles size={16} className="text-yellow-300" />
-              Holiday Window Cleaning Season
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-yellow-300 text-green-950 rounded-full text-xs sm:text-sm font-extrabold uppercase tracking-wide mb-6">
+              <Sparkles size={16} className="hidden sm:block" />
+              Zero Extra Cost for 3 Windows
             </div>
 
-            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
-              Let the Holidays <span className="text-yellow-200">Shine Through</span>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
+              Get a Clearer View This Winter —
+              <span className="text-yellow-200"> 3 Windows Cleaned FREE</span>
             </h1>
 
-            <p className="text-xl text-green-50 leading-relaxed mb-8 max-w-2xl">
-              Crystal-clear windows for the season ahead. Professional residential window cleaning
-              by trained, insured technicians, so your home looks its best for every gathering.
+            <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-8 max-w-2xl">
+              Winter is here, and your windows deserve some attention. Book your professional
+              window cleaning and get 3 windows cleaned for free. Crystal-clear views,
+              zero extra cost.
             </p>
 
             <button
               onClick={scrollToForm}
-              className="inline-flex items-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-bold text-lg shadow-lg hover:bg-red-700 hover:shadow-xl transition-all"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-bold text-lg shadow-lg hover:bg-red-700 hover:shadow-xl transition-all"
             >
-              Request Your Holiday Quote
+              Claim the Free Windows Offer
               <ArrowRight size={20} />
             </button>
           </div>
@@ -147,19 +149,19 @@ export function HolidayWindowCleaningCampaignPage() {
       </section>
 
       {/* Benefits */}
-      <section className="py-20">
+      <section className="py-14 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-14">
-            <h2 className="text-4xl md:text-5xl font-bold text-green-950 mb-6 leading-tight">
+          <div className="text-center max-w-3xl mx-auto mb-10 md:mb-14">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-green-950 mb-4 md:mb-6 leading-tight">
               Why Professional Window Cleaning Matters
             </h2>
-            <p className="text-xl text-slate-600 leading-relaxed">
+            <p className="text-lg sm:text-xl text-slate-600 leading-relaxed">
               Your windows are the first thing guests notice and the last thing most people clean.
               Here is what a professional visit gives your home.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {BENEFITS.map(({ icon: Icon, title, text }) => (
               <div
                 key={title}
@@ -176,18 +178,22 @@ export function HolidayWindowCleaningCampaignPage() {
         </div>
       </section>
 
-      {/* Packages & Form */}
-      <section id="holiday-form" className="py-20 bg-green-950 text-white">
+      {/* Offer Banner + Packages & Form */}
+      <section id="holiday-form" className="py-14 md:py-20 bg-green-950 text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">Request Your Holiday Quote</h2>
-            <p className="text-xl text-green-50 leading-relaxed">
+          <div className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
+            <div className="inline-flex flex-wrap items-center justify-center gap-2 px-5 py-3 bg-yellow-300 text-green-950 rounded-full text-sm sm:text-base font-extrabold uppercase tracking-wide mb-5">
+              <Sparkles size={18} />
+              3 Windows Cleaned Free with Every Booking
+            </div>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight">Claim Your Free Windows</h2>
+            <p className="text-lg sm:text-xl text-green-50 leading-relaxed">
               Choose the service level that fits your home, then tell us where to find you.
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-5 gap-10">
-            <div className="lg:col-span-2 space-y-4">
+          <div className="grid lg:grid-cols-5 gap-6 lg:gap-10">
+            <div className="lg:col-span-2 space-y-3 sm:space-y-4 order-2 lg:order-1">
               <p className="text-sm font-bold uppercase tracking-widest text-yellow-200 mb-2">Service Levels</p>
               {PACKAGES.map((pkg) => {
                 const selected = formData.packageName === pkg.name;
@@ -226,11 +232,11 @@ export function HolidayWindowCleaningCampaignPage() {
               <p className="text-sm text-green-100">Service level is optional. Not sure yet? Leave it blank and we will recommend one.</p>
             </div>
 
-            <form onSubmit={handleSubmit} className="lg:col-span-3 bg-white text-slate-900 rounded-2xl p-8 md:p-10 shadow-2xl">
-              <h3 className="text-2xl font-bold text-green-950 mb-2">Your Details</h3>
-              <p className="text-slate-600 mb-8">We will reach out to confirm your appointment.</p>
+            <form onSubmit={handleSubmit} className="lg:col-span-3 order-1 lg:order-2 bg-white text-slate-900 rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl">
+              <h3 className="text-xl sm:text-2xl font-bold text-green-950 mb-2">Your Details</h3>
+              <p className="text-slate-600 mb-6 sm:mb-8">We will reach out to confirm your appointment.</p>
 
-              <div className="grid sm:grid-cols-2 gap-5 mb-5">
+              <div className="grid sm:grid-cols-2 gap-4 sm:gap-5 mb-4 sm:mb-5">
                 <div>
                   <label htmlFor="holiday-first-name" className="block text-sm font-semibold text-slate-700 mb-2">
                     First Name <span className="text-red-600">*</span>
@@ -261,7 +267,7 @@ export function HolidayWindowCleaningCampaignPage() {
                 </div>
               </div>
 
-              <div className="mb-8">
+              <div className="mb-4 sm:mb-5">
                 <label htmlFor="holiday-address" className="block text-sm font-semibold text-slate-700 mb-2">
                   Property Address <span className="text-red-600">*</span>
                 </label>
@@ -276,7 +282,7 @@ export function HolidayWindowCleaningCampaignPage() {
                 />
               </div>
 
-              <div className="mb-8">
+              <div className="mb-6 sm:mb-8">
                 <label htmlFor="holiday-package" className="block text-sm font-semibold text-slate-700 mb-2">
                   Service Level
                 </label>
