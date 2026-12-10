@@ -131,17 +131,22 @@ export function HolidayWindowCleaningCampaignPage() {
               <span className="text-yellow-200"> 3 Windows Cleaned FREE</span>
             </h1>
 
-            <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-8 max-w-2xl">
+            <p className="text-lg sm:text-xl text-green-50 leading-relaxed mb-4 max-w-2xl">
               Winter is here, and your windows deserve some attention. Book your professional
               window cleaning and get 3 windows cleaned for free. Crystal-clear views,
               zero extra cost.
             </p>
 
+            <p className="text-base sm:text-lg text-yellow-200 font-semibold leading-relaxed mb-8 max-w-2xl">
+              Don't wait any longer to clean the windows and remove the dirt and grime from the
+              sills. It's been sitting low on the honey-doo list for months — let us do it!
+            </p>
+
             <button
               onClick={scrollToForm}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-bold text-lg shadow-lg hover:bg-red-700 hover:shadow-xl transition-all"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-bold text-lg shadow-lg hover:bg-red-700 hover:shadow-xl hover:scale-[1.02] transition-all animate-pulse sm:animate-none"
             >
-              Claim the Free Windows Offer
+              Let Us Do It — Click Here!
               <ArrowRight size={20} />
             </button>
           </div>
@@ -186,9 +191,10 @@ export function HolidayWindowCleaningCampaignPage() {
               <Sparkles size={18} />
               3 Windows Cleaned Free with Every Booking
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight">Claim Your Free Windows</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6 leading-tight">Let Us Do It — Claim Your Free Windows</h2>
             <p className="text-lg sm:text-xl text-green-50 leading-relaxed">
-              Choose the service level that fits your home, then tell us where to find you.
+              Cross it off the honey-doo list today. Choose the service level that fits your home,
+              then tell us where to find you.
             </p>
           </div>
 
@@ -233,7 +239,7 @@ export function HolidayWindowCleaningCampaignPage() {
             </div>
 
             <form onSubmit={handleSubmit} className="lg:col-span-3 order-1 lg:order-2 bg-white text-slate-900 rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl">
-              <h3 className="text-xl sm:text-2xl font-bold text-green-950 mb-2">Your Details</h3>
+              <h3 className="text-xl sm:text-2xl font-bold text-green-950 mb-2">Cross It Off the List</h3>
               <p className="text-slate-600 mb-6 sm:mb-8">We will reach out to confirm your appointment.</p>
 
               <div className="grid sm:grid-cols-2 gap-4 sm:gap-5 mb-4 sm:mb-5">
@@ -312,7 +318,7 @@ export function HolidayWindowCleaningCampaignPage() {
                 disabled={isSubmitting}
                 className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-bold text-lg shadow-lg hover:bg-red-700 hover:shadow-xl transition-all disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                {isSubmitting ? 'Sending...' : 'Request My Holiday Quote'}
+                {isSubmitting ? 'Sending...' : "Let Us Do It — Send My Request"}
                 {!isSubmitting && <ArrowRight size={20} />}
               </button>
             </form>
